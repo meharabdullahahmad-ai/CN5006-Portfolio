@@ -10,7 +10,7 @@ console.log("Programme run on: " + new Date().toLocaleString('en-GB'));
 EmployeeInfo("John", 50000);
 
 // Exercise 2: arrow function
-EmpSkills("java", "3010706", "Not assigned");
+EmpSkills("java", "3010706", "Lab Group 3");
 
 // Exercise 3: local modules
 console.log("Student Name: " + student.getName());
