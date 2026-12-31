@@ -1,0 +1,43 @@
+.calculator {
+  width: 280px;
+  padding: 16px;
+  border-radius: 14px;
+  background: #22303c;
+}
+
+.display {
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  background: #e8f0e4;
+  text-align: right;
+}
+
+.sum {
+  min-height: 1.4em;
+  color: #55635a;
+}
+
+.answer {
+  min-height: 1.3em;
+  font-size: 1.6rem;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.keys {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+
+.keys button {
+  padding: 14px 0;
+  border: 0;
+  border-radius: 8px;
+  font-size: 1.1rem;
+}
+
+.digit { background: #f5f7f8; }
+.operator { background: #f0a63c; }
+.keys .clear { grid-column: 1 / -1; background: #d8dfe4; }

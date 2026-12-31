@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Student Enrollment Form</title></head>
+<body style="background: beige">
+<form action="/submit-data" method="post">
+  <p><strong>Student Details</strong></p>
+  First Name: <input name="firstName" type="text"><br><br>
+  Last Name: <input name="lastName" type="text"><br><br>
+  Email: <input type="email" name="email"><br><br>
+  Age: <input name="myAge" type="number" min="18"><br>
+  <p>Please select your gender:</p>
+  <label><input type="radio" name="gender" value="male"> Male</label><br>
+  <label><input type="radio" name="gender" value="female"> Female</label><br>
+  <label><input type="radio" name="gender" value="other"> Other</label>
+  <p>Qualifications</p>
+  <label><input type="checkbox" name="Qual" value="GCSE"> GCSE</label><br>
+  <label><input type="checkbox" name="Qual" value="A-level"> A-level</label><br>
+  <label><input type="checkbox" name="Qual" value="Higher National Certificate"> Higher National Certificate/Level 4</label><br>
+  <label><input type="checkbox" name="Qual" value="HND"> Foundation Degree/HND/DipHE/Level 5</label><br>
+  <label><input type="checkbox" name="Qual" value="B.Sc"> Bachelor Degree/Level 6</label><br>
+  <label><input type="checkbox" name="Qual" value="Master Degree"> Master Degree/PGCE/Level 7</label><br>
+  <label><input type="checkbox" name="Qual" value="PhD"> PhD/Level 8</label><br>
+  <input type="submit">
+</form>
+</body>
+</html>

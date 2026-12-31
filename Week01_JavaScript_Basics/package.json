@@ -1,0 +1,1 @@
+{ "name": "week01", "version": "1.0.0", "private": true, "dependencies": { "prompt-sync": "^4.2.0" } }

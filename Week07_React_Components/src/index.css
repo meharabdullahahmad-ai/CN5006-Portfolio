@@ -1,0 +1,10 @@
+body {
+  font-family: system-ui, Arial, sans-serif;
+  margin: 2rem;
+  color: #1d2733;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}

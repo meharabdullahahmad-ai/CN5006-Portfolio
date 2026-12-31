@@ -1,0 +1,1 @@
+{ "name": "week04", "version": "1.0.0", "private": true, "dependencies": { "mongoose": "^8.9.0" } }

@@ -1,0 +1,20 @@
+.widgets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.widget {
+  width: 180px;
+  padding: 1rem;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.widget .emoji {
+  font-size: 3.5rem;
+}
+
+.sunny { background: #ffe9a8; }
+.rainy { background: #bcd6ee; }
+.cloudy { background: #dde1e6; }
